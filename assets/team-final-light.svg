@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" width="400" height="468" role="img" aria-labelledby="t d">
+  <title id="t">How I work with a team of agents</title>
+  <desc id="d">How I work. I dictate the plan by voice, review it and approve it before any code is written, answer the agents' questions, and ship when the tester's end-to-end report passes. A lead agent splits the plan into tasks for engineer agents, who build in their own worktrees, a tester agent, who tests end to end in a browser, and a product agent, who checks numbers, mocks and specs. Questions and test reports come back to me. Every agent reads from and writes to the brain, one git repo of rules, skills, progress and history; my corrections become rules there. hos runs the team on my machine.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#1f2328}
+    .t{font-weight:600;font-size:16px}
+    .d{font-size:13px;fill:#59636e}
+    .f{font-size:12.5px;fill:#59636e}
+    .s{font-size:11px;letter-spacing:.07em;fill:#59636e}
+  </style>
+  <defs>
+    <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6700"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker>
+  </defs>
+
+  <!-- hos: the frame around the team -->
+  <rect x="4" y="118" width="392" height="344" rx="12" fill="none" stroke="#d1d9e0" stroke-dasharray="5 4"/>
+  <text x="200" y="452" text-anchor="middle" class="s">HOS · RUNS THE TEAM ON MY MACHINE</text>
+
+  <!-- me -->
+  <rect x="60" y="6" width="280" height="66" rx="10" fill="#ffffff" stroke="#9a6700" stroke-width="1.8"/>
+  <text x="200" y="30" text-anchor="middle" class="t">me</text>
+  <text x="200" y="48" text-anchor="middle" class="d">dictate · review · approve the plan</text>
+  <text x="200" y="64" text-anchor="middle" class="d">answer questions · ship</text>
+
+  <!-- plan down, results up -->
+  <path d="M150 72V127" stroke="#9a6700" stroke-width="1.6" marker-end="url(#am)"/>
+  <text x="141" y="96" text-anchor="end" class="f">plan,</text>
+  <text x="141" y="111" text-anchor="end" class="f">by voice</text>
+  <path d="M250 129V74" stroke="#0969da" stroke-width="1.6" marker-end="url(#aa)"/>
+  <text x="259" y="96" class="f">questions,</text>
+  <text x="259" y="111" class="f">test reports</text>
+
+  <!-- lead -->
+  <rect x="60" y="130" width="280" height="58" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="200" y="154" text-anchor="middle" class="t">lead agent</text>
+  <text x="200" y="174" text-anchor="middle" class="d">splits the plan into tasks</text>
+
+  <!-- tasks fan out -->
+  <path d="M150 188L74 230" stroke="#0969da" stroke-width="1.4" fill="none" marker-end="url(#aa)"/>
+  <path d="M200 188V230" stroke="#0969da" stroke-width="1.4" fill="none" marker-end="url(#aa)"/>
+  <path d="M250 188L326 230" stroke="#0969da" stroke-width="1.4" fill="none" marker-end="url(#aa)"/>
+  <text x="208" y="214" class="f">tasks</text>
+
+  <!-- helpers -->
+  <rect x="12" y="232" width="120" height="76" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="72" y="256" text-anchor="middle" class="t">engineers</text>
+  <text x="72" y="276" text-anchor="middle" class="d">build in their</text>
+  <text x="72" y="293" text-anchor="middle" class="d">own worktrees</text>
+  <rect x="140" y="232" width="120" height="76" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="200" y="256" text-anchor="middle" class="t">tester</text>
+  <text x="200" y="276" text-anchor="middle" class="d">tests end to end</text>
+  <text x="200" y="293" text-anchor="middle" class="d">in a browser</text>
+  <rect x="268" y="232" width="120" height="76" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="328" y="256" text-anchor="middle" class="t">product</text>
+  <text x="328" y="276" text-anchor="middle" class="d">numbers, mocks</text>
+  <text x="328" y="293" text-anchor="middle" class="d">and specs</text>
+
+  <!-- every agent reads from and writes to the brain -->
+  <path d="M72 310V346" stroke="#1a7f37" stroke-width="1.4" fill="none" marker-start="url(#ab)" marker-end="url(#ab)"/>
+  <path d="M200 310V346" stroke="#1a7f37" stroke-width="1.4" fill="none" marker-start="url(#ab)" marker-end="url(#ab)"/>
+  <path d="M328 310V346" stroke="#1a7f37" stroke-width="1.4" fill="none" marker-start="url(#ab)" marker-end="url(#ab)"/>
+
+  <!-- brain -->
+  <rect x="12" y="348" width="376" height="84" rx="10" fill="#ffffff" stroke="#1a7f37" stroke-width="1.6"/>
+  <text x="200" y="372" text-anchor="middle" class="t">brain</text>
+  <text x="200" y="393" text-anchor="middle" class="d">one git repo: rules, skills, progress, history</text>
+  <text x="200" y="412" text-anchor="middle" class="d">every agent starts here · corrections become rules</text>
+</svg>

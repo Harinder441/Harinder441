@@ -1,41 +1,17 @@
-# <h1 align="center">Hi there 👋, I'm Harinder Singh</h1>
+### I build agents, and I build with agents.
 
-### <h3 align="center">A passionate full stack web developer from India</h3>
+I'm a Shopify engineer at SkaiLama. I build Shopify apps and the AI inside them: checkout and discount logic, chatbots for merchants, MCP servers. I build them with a team of coding agents, and [hos](https://github.com/Harinder441/hos) is the system that runs that team. I built it, and it's open source.
 
-- 🔭 I’m currently a FullStack Web Developer.(React/Laravel)
-- 🌱 I’m currently learning React Native
-- 👯 I’m looking to collaborate on projects related to full stack
-- 💬 Ask me about MERN Stack, PHP Laravel, Python Flask
-- 📫 How to reach me: **harindersingh2107@gmail.com**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/team-final-dark.svg">
+  <img alt="How I work. I dictate the plan by voice, review it and approve it before any code is written, answer the agents' questions, and ship when the tester's end-to-end report passes. A lead agent splits the plan into tasks for engineer agents, who build in their own worktrees, a tester agent, who tests end to end in a browser, and a product agent, who checks numbers, mocks and specs. Questions and test reports come back to me. Every agent reads from and writes to the brain, one git repo of rules, skills, progress and history; my corrections become rules there. hos runs the team on my machine." src="./assets/team-final-light.svg" width="400">
+</picture>
 
+**How I work**
 
-### Techs and tools I use:
+- **I decide the plan.** I dictate it by voice and say what "done" means. I review the plan and approve it; no code is written before that.
+- **Agents build.** A lead agent splits the plan into tasks. Engineers build in their own worktrees, a tester checks the result end to end in a browser, a product agent checks the numbers.
+- **I answer and ship.** I answer the agents' questions as they come up. Agent output is not done until the tester has tested it end to end; when that report passes, I ship.
+- **The brain remembers.** Rules, skills and progress live in one git repo that every agent starts from. When I correct an agent, the correction becomes a rule.
 
-<div display="flex" style="padding-bottom=10px;">
-<img src="https://user-images.githubusercontent.com/84341752/168602231-2d2b940d-3242-4aca-a6ca-37c5e238f912.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168603689-7b770a55-5ae4-44b8-b9e0-63bd63152fcb.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168603717-174c1069-c939-4e94-85b9-031adb282299.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168603935-11f12caf-c633-4011-9b5f-5059c792b737.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604081-104477ce-5524-46cd-b7b0-54f7bbaab6f8.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604103-33fa5659-1e17-40f4-a5fc-6516c5da69fc.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604137-81f4bb3e-eed5-45e0-85a7-12a1928c66e9.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168603818-4e970757-710e-4cae-a5ef-44343012d8e7.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604023-b944c6eb-0659-4640-b67d-8170f855de79.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604055-ec250d89-7be9-4e8f-8d80-9e5675646f2f.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604233-98aa8c46-6646-4d5f-aa38-bd9fa983d0d2.svg" width="40">
-<img src="https://user-images.githubusercontent.com/84341752/168604280-e2b697a1-86df-4a28-9797-2875d4bba352.svg" width="40">
-</div>
-
-<div>&nbsp;
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=harinder441&show_icons=true&theme=dark" alt="harinder">
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harinder441&layout=compact&theme=dark" alt="harinder" />
-</p>
-&nbsp;
-<p>
-  <img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=harinder441&theme=dark" alt="harinder" />
-</p>
-</div>
+**[My site](https://harinder441.vercel.app)**: one line a day about code · [hos](https://gethos.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harinder441)
