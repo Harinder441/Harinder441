@@ -2,10 +2,12 @@
 
 I'm a Shopify engineer at SkaiLama. I build Shopify apps and the AI inside them: checkout and discount logic, chatbots for merchants, MCP servers. I build them with a team of coding agents, and [hos](https://github.com/Harinder441/hos) is the system that runs that team. I built it, and it's open source.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/team-final-dark.svg">
-  <img alt="How I work. I dictate the plan by voice, review it and approve it before any code is written, answer the agents' questions, and ship when the tester's end-to-end report passes. A lead agent splits the plan into tasks for engineer agents, who build in their own worktrees, a tester agent, who tests end to end in a browser, and a product agent, who checks numbers, mocks and specs. Questions and test reports come back to me. Every agent reads from and writes to the brain, one git repo of rules, skills, progress and history; my corrections become rules there. hos runs the team on my machine." src="./assets/team-final-light.svg" width="400">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/team-final-dark.svg">
+    <img alt="How I work. I dictate the plan by voice, review it and approve it before any code is written, answer the agents' questions, and ship when the tester's end-to-end report passes. A lead agent splits the plan into tasks for engineer agents, who build in their own worktrees, a tester agent, who tests end to end in a browser, and a product agent, who checks numbers, mocks and specs. Questions and test reports come back to me. Every agent reads from and writes to the brain, one git repo of rules, skills, progress and history; my corrections become rules there. hos runs the team on my machine." src="./assets/team-final-light.svg" width="100%">
+  </picture>
+</p>
 
 **How I work**
 
