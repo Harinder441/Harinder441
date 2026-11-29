@@ -16,4 +16,6 @@ I'm a Shopify engineer at SkaiLama. I build Shopify apps and the AI inside them:
 - **I answer and ship.** I answer the agents' questions as they come up. Agent output is not done until the tester has tested it end to end; when that report passes, I ship.
 - **The brain remembers.** Rules, skills and progress live in one git repo that every agent starts from. When I correct an agent, the correction becomes a rule.
 
+**[Sahaj](https://sahaj-apps.vercel.app)**: small Punjabi apps, offline and voice first · stories: [Tide](https://harinder441.vercel.app/story/tide/) · [LifeOS](https://harinder441.vercel.app/story/lifeos/)
+
 **[My site](https://harinder441.vercel.app)**: one line a day about code · [hos](https://gethos.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harinder441)
